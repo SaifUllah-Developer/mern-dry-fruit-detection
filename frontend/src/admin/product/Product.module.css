@@ -1,0 +1,284 @@
+/* Product Table Styles */
+.productsTable {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.productsTable table {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+.productsTable thead {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-bottom: 2px solid #dee2e6;
+}
+
+.productsTable thead th {
+  padding: 12px 8px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #495057;
+  white-space: nowrap;
+  vertical-align: middle;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.productsTable tbody td {
+  padding: 12px 8px;
+  vertical-align: middle;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.productsTable tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Column Width Classes */
+.colIndex {
+  width: 50px;
+  text-align: center;
+}
+
+.colImage {
+  width: 80px;
+  text-align: center;
+}
+
+.colProduct {
+  width: 120px;
+  min-width: 120px;
+  font-weight: 500;
+  color: #212529;
+}
+
+.colDescription {
+  width: 200px;
+  max-width: 200px;
+  text-align: left;
+}
+
+.colDescription .textTruncate {
+  max-width: 200px;
+  display: block;
+}
+
+.textTruncate {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  cursor: help;
+  vertical-align: middle;
+}
+
+.colNumeric {
+  width: 70px;
+  text-align: center;
+  font-weight: 500;
+  color: #495057;
+}
+
+.colVitamins,
+.colMinerals {
+  width: 140px;
+  max-width: 140px;
+  font-size: 0.75rem;
+  text-align: left;
+  line-height: 1.4;
+}
+
+.vitaminMineralsBadge {
+  display: inline-block;
+  padding: 2px 6px;
+  margin: 2px;
+  background: #e7f3ff;
+  color: #0066cc;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.vitaminMineralsBadge.mineral {
+  background: #fff4e6;
+  color: #cc6600;
+}
+
+.colPrice {
+  width: 80px;
+  text-align: center;
+  font-weight: 600;
+  color: #28a745;
+}
+
+.colShop,
+.colProvince {
+  width: 100px;
+  max-width: 100px;
+  text-align: left;
+}
+
+.colShop .textTruncate,
+.colProvince .textTruncate {
+  max-width: 100px;
+}
+
+.colTrending {
+  width: 80px;
+  text-align: center;
+}
+
+.colActions {
+  width: 140px;
+  text-align: center;
+}
+
+/* Image Styling */
+.productImage {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #e9ecef;
+  transition: transform 0.2s;
+}
+
+.productImage:hover {
+  transform: scale(1.1);
+  border-color: #ff7a1a;
+}
+
+/* Badge Styling */
+.trendingBadge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Action Buttons */
+.actionButtons {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+}
+
+.actionButtons .btn {
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1400px) {
+  .colDescription {
+    width: 150px;
+    max-width: 150px;
+  }
+  
+  .colVitamins,
+  .colMinerals {
+    width: 120px;
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .productsTable {
+    font-size: 0.85rem;
+  }
+  
+  .colDescription {
+    width: 150px;
+    max-width: 150px;
+  }
+  
+  .colDescription .textTruncate {
+    max-width: 150px;
+  }
+  
+  .colVitamins,
+  .colMinerals {
+    width: 110px;
+    max-width: 110px;
+    font-size: 0.7rem;
+  }
+  
+  .tableWrapper {
+    min-width: 1400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .tableWrapper {
+    min-width: 1200px;
+  }
+  
+  .headerActions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .headerActions h4 {
+    font-size: 1.25rem;
+  }
+}
+
+/* Empty State */
+.emptyState {
+  padding: 60px 20px;
+  text-align: center;
+  color: #6c757d;
+}
+
+.emptyStateIcon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+/* Table Container */
+.tableContainer {
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  -webkit-overflow-scrolling: touch;
+}
+
+.tableWrapper {
+  min-width: 1600px; /* Ensure table doesn't compress too much */
+}
+
+/* Header Actions */
+.headerActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.headerActions h4 {
+  margin: 0;
+  color: #212529;
+  font-weight: 600;
+}
+
+/* Loading State */
+.loadingContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+

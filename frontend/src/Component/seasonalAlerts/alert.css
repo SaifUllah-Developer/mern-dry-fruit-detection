@@ -1,0 +1,359 @@
+/* Professional Seasonal Alerts Design */
+.alert-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  padding: 20px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.alert-modal {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  animation: slideUp 0.4s ease-out;
+  margin-top: 80px;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #fb923c, #f97316);
+  color: #fff;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.title-main {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #ffffff;
+}
+
+.title-subtitle {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 0.5rem;
+}
+
+.close-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 1.4rem;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  right: 1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.modal-content {
+  padding: 2rem 2rem 0 2rem;
+}
+
+.loading-state {
+  text-align: center;
+  padding: 3rem 0;
+  color: #64748b;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f1f5f9;
+  border-top-color: #fb923c;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.season-highlight {
+  background: linear-gradient(135deg, #fef7f0, #fef3e2);
+  border: 1px solid #fed7aa;
+  padding: 1.75rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.season-badge {
+  display: inline-flex;
+  background: linear-gradient(135deg, #fb923c, #f97316);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 24px;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 12px rgba(251, 146, 60, 0.2);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.season-dates {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.date-item {
+  flex: 1;
+  text-align: center;
+  max-width: 200px;
+}
+
+.date-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.date-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e293b;
+  padding: 0.5rem 1rem;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.date-separator {
+  font-size: 1.2rem;
+  color: #fb923c;
+  font-weight: 700;
+  margin: 0 0.5rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.section-header h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.fruits-count {
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  color: #64748b;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+}
+
+.fruits-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.fruit-item {
+  border: 1px solid #e2e8f0;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.fruit-item:hover {
+  background: linear-gradient(135deg, #fef7f0, #fef3e2);
+  border-color: #fb923c;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(251, 146, 60, 0.15);
+}
+
+.fruit-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1e293b;
+  text-align: center;
+}
+
+.modal-actions {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.action-btn.primary {
+  background: linear-gradient(135deg, #fb923c, #f97316);
+  border: none;
+  color: #fff;
+  padding: 0.875rem 2rem;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(251, 146, 60, 0.25);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.9rem;
+}
+
+.action-btn.primary:hover {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(251, 146, 60, 0.35);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .alert-modal {
+    max-width: 95%;
+    margin: 1rem;
+  }
+
+  .modal-header {
+    padding: 1.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .title-main {
+    font-size: 1.4rem;
+  }
+
+  .title-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .close-btn {
+    position: static;
+    transform: none;
+    width: 36px;
+    height: 36px;
+    font-size: 1.1rem;
+    align-self: flex-end;
+  }
+
+  .close-btn:hover {
+    transform: scale(1.05);
+  }
+
+  .modal-content {
+    padding: 1.5rem 1.5rem 0 1.5rem;
+  }
+
+  .season-highlight {
+    padding: 1.25rem;
+  }
+
+  .season-dates {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .date-separator {
+    display: none;
+  }
+
+  .fruits-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal-header {
+    padding: 1.25rem;
+  }
+
+  .title-main {
+    font-size: 1.2rem;
+  }
+
+  .modal-content {
+    padding: 1.25rem;
+  }
+
+  .season-highlight {
+    padding: 1rem;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .fruits-list {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .fruit-item {
+    padding: 0.875rem 1rem;
+  }
+}

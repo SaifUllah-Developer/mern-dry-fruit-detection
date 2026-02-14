@@ -1,0 +1,14 @@
+# Root safety
+node_modules/
+.env
+.history
+
+# Backend
+Dry-Fruit-Backend/node_modules/
+Dry-Fruit-Backend/config.env
+
+# Frontend
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/build/
